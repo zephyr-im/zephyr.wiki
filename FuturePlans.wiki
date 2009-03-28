@@ -3,6 +3,8 @@
 
 Here is a brain dump of the current checklist / future plans:
 
+*3.0 beta
+*****dist tools (filter debian/ directory
 *3.0 release
 	* fix OPERATING for kerberos 5
 	* fix INSTALL for c-ares (possibly tweak configure some more)
