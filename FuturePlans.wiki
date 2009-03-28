@@ -12,6 +12,7 @@ Here is a dump of the current checklist / future plans:
 	* test interrealm
 	* ready tzc patches
 *medium term
+*****unsigned char *everything
 *****braindump packet length issue
 	* refactor Z_{Zcode,}FormatRawHeader
 	* refactor server%ZCheckAuthentication, lib%ZCheckZcodeAuthentication
