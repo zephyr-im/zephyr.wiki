@@ -1,0 +1,17 @@
+
+== NegotiateAuth ==
+
+[http://grolmsnet.de/kerbtut/firefox.html how to make firefox work]
+
+If you are not coming from ATHENA.MIT.EDU right now, you probably need to add something to the <tt>[capaths]</tt> section 
+of your krb5.conf.  It should look something like this:
+
+<pre>
+[capaths]
+        YOUR.REALM = {
+                ATHENA.MIT.EDU = .
+                1TS.ORG = ATHENA.MIT.EDU
+        }
+</pre>
+
+(This presumes that you've shared keys with ATHENA.MIT.EDU.  If you don't, and you want in via kerberos, uh, contact someone via zephyr?)
