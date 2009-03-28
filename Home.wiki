@@ -11,8 +11,6 @@ There are some FuturePlans.
 Authentication to the SVN repository is also via gssapi, but that won't matter to you unless
 you have a commit bit.
 
-Hey look, it's a [http://zephyr.1ts.org/export/2358/distribution/zephyr-3.0%7Ebeta.2356.tar.gz beta release]
-(md5sum = 41e3a06f8e3760c3f538efd3e4e8ddc7, not sure what good that does in a wiki...)
 == Wiki ==
 
 As all Wiki pages, this page is editable, this means that you can
