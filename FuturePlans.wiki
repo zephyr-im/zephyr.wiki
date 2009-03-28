@@ -1,9 +1,9 @@
 = Future Plans =
 
-Here is a brain dump of the current checklist / future plans:
+Here is a dump of the current checklist / future plans:
 
  * 3.0 beta
-        * dist tools (filter debian/ directory
+        * dist tools (filter debian/ directory, record version #, tag, etc)
  * 3.0 release
 	* fix OPERATING for kerberos 5
 	* fix INSTALL for c-ares (possibly tweak configure some more)
@@ -12,12 +12,13 @@ Here is a brain dump of the current checklist / future plans:
 	* test interrealm
 	* ready tzc patches
  * medium term
+        * braindump packet length issue
 	* refactor Z_{Zcode,}!FormatRawHeader
 	* refactor server%ZCheckAuthentication, lib%ZCheckZcodeAuthentication
 	* zwgc libnotify port?
 	* zwgc dbus port?
-	* packaget a python-zephyr + libnotify hack
-	* gzwrite?
+	* pick a python-zephyr and import a libnotify hack
+	* gzwrite
 	* library dependency braindamage
  * long term
 	* actual ipv6 support
@@ -28,4 +29,7 @@ Here is a brain dump of the current checklist / future plans:
           * given above, windows gaim plugin
 	* test suites
 	* natbusting
-	* user-server encryption	     
+	* user-server encryption
+ * grim darkness of the far future
+  * thread safety (zephyr_context *)
+  * multi-realm client
