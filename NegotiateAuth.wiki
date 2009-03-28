@@ -13,4 +13,15 @@ of your krb5.conf.  It should look something like this:
         }
 }}}
 
-(This presumes that you've shared keys with ATHENA.MIT.EDU.  If you don't, and you want in via kerberos, uh, contact someone via zephyr?)
+(This presumes that you've shared keys with ATHENA.MIT.EDU.  If you don't, and you want in via kerberos, uh, contact kcr via zephyr?)
+
+Currently configured remote realms on the server end:
+
+ * ATHENA.MIT.EDU
+ * CSAIL.MIT.EDU
+ * ANDREW.CMU.EDU
+ * IASTATE.EDU
+ * CS.CMU.EDU
+ * THOK.ORG
+ * DEMENTIA.ORG
+ * GRAND.CENTRAL.ORG
