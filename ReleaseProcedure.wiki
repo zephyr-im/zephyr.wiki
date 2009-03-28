@@ -6,10 +6,9 @@ Mostly notes to myself, will be a shell script soon:
 VERSION=$(dpkg-parsechangelog | awk '$1=="Version:" { print $2 }')
 REVISION=$(svn info | awk '$1=="Revision:" { print $2 }')
 NEWVERSION=$(echo $VERSION | sed -e "s/^[0-9]://;s/\.HEAD/.$REVISION/")
-svn cp svn://zephyr.1ts.org/trunk@$REVISION svn://zephyr.1ts.org/branches/$NEWVERSION -m "tag $NEWVERSION"
-TMP=$(mktemp -d)
 TAG=svn://zephyr.1ts.org/branches/$NEWVERSION
 svn cp svn://zephyr.1ts.org/trunk@$REVISION $TAG -m "tag $NEWVERSION"
+TMP=$(mktemp -d)
 svn export $TAG/zephyr $TMP/zephyr-$NEWVERSION
 DISTFILE=zephyr-${NEWVERSION}.tar.gz
 tar cvzf $DISTFILE --exclude=debian -C $TMP zephyr-$NEWVERSION
