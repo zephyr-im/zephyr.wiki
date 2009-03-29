@@ -3,7 +3,7 @@
 [http://grolmsnet.de/kerbtut/firefox.html how to make firefox work]
 
 If you are not coming from ATHENA.MIT.EDU right now, you probably need to add something to the {{{[capaths]}}} section 
-of your krb5.conf.  It should look something like this:
+of your krb5.conf.  It should probably look something like this:
 
 {{{
 [capaths]
