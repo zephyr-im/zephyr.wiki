@@ -1,6 +1,8 @@
 
 == Future Plans ==
 
+(This current form is in the process of being superseded by tickets)
+
 Here is a dump of the current checklist / future plans:
 
 *3.0 beta
