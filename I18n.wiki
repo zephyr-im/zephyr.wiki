@@ -1,3 +1,5 @@
+= I~~nternationalizatio~~n =
+
 Zephyr's concession to internationalization basically consists of declaring character sets.
 
 [wiki:3.0Changes Version 3.0] adds two new header fields fields, the second of which is a 16-bit number (kind of a waste really), that represents the MibEnum number of a character set. (Go look it up at IANA.ORG).  In practice
