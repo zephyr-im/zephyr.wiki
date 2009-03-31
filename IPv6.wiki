@@ -7,6 +7,15 @@ With [http://en.wikipedia.org/wiki/6to4 6to4], totally a cleaner alternative to 
 First steps have been made, by separating out the sender_addr from the zuid, and making clients aware
 that if it's 16 bytes long, it's an ipv6 address.  zwgc already uses getnameinfo for reverse lookups.
 
+Things that still need to happen:
+*The code needs to be swept for places that only refer to a sockaddr_in, or only transmit a sockaddr_in, etc.
+*The client needs to work out that it has a routable ipv6 address and all the servers it wants to talk to 
+   do as well.
+*In ipv6 mode, the zuid, instead of including the address verbatim, needs to xor the address down to four bytes.
+*The server should rebroadcast the observed origin of the packet rather than where the client thinks it is.
+ 
+
+====
 A discussion between myself(<tt>kcr</tt>) (odd depths) and <tt>raeburn</tt> (even depths), that started with IPv6 and wandered into NatBusting:
 
 >>>>> How much thought have you given to zephyr over ipv6?
