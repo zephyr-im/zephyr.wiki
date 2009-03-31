@@ -1,37 +1,25 @@
 = Future Plans =
 
-(This current form is in the process of being superseded by tickets)
+[wiki:I18n I18n]
+GzWrite
+[wiki:IPv6 IPv6]
+SmartRealm
+[wiki:InLibraryZHM InLibraryZHM]
+ReleaseProcedure
+TestSuites
+NatBusting
+SmartRealm
 
-Here is a dump of the current checklist / future plans:
+== Tickets by era ==
 
- * 3.0 beta
-        * dist tools (filter debian/ directory, record version #, tag, etc)
- * 3.0 release
-	* fix OPERATING for kerberos 5
-	* fix INSTALL for c-ares (possibly tweak configure some more)
-	* character translation for zwgc
-	* test interrealm
-	* ready tzc patches
- * medium term
-        * unsigned char *everything
-        * braindump packet length issue
-	* refactor Z_{Zcode,}!FormatRawHeader
-	* refactor server%ZCheckAuthentication, lib%ZCheckZcodeAuthentication
-	* zwgc libnotify port?
-	* zwgc dbus port?
-	* pick a python-zephyr and import a libnotify hack
-	* gzwrite
-	* library dependency braindamage
- * long term
-	* actual ipv6 support
-	* smartrealm (GRAND.CENTRAL.ORG)
-	* zephyr.conf
-	* authentication-switchable single library
-	* /optional/ in-library zhm
-          * given above, windows gaim plugin
-	* test suites
-	* natbusting
-	* user-server encryption
- * grim darkness of the far future
-  * thread safety (zephyr_context *)
-  * multi-realm client
+=== 3.0 release ===
+[[TicketQuery(milestone=3.0 release)]]
+
+=== medium term ===
+[[TicketQuery(milestone=medium term)]]
+
+=== long term ===
+[[TicketQuery(milestone=long term)]]
+
+=== in the grim darkness of the far future there is only zephyr ===
+[[TicketQuery(milestone=grim darkness of the far future)]]
