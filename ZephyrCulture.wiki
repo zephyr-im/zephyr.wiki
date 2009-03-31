@@ -1,0 +1,4 @@
+= Zephyr Culture =
+
+Zephyr's culture is interesting, I think, because most clients make you explicitly send rather than just sending when you press return.
+Zephyr messages (zephyrgrams) are usually paragraphs, made up of complete sentences.
