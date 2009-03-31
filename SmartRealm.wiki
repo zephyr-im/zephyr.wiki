@@ -1,4 +1,9 @@
 
+== smartrealm ==
+
+=== (proposed) ===
+(see #22)
+
 A way to make InterRealm scale.
 
 Basically, designate a realm (GRAND.CENTRAL.ORG, anyone?) as a "smartrealm" (by analogy to smarthost in mail configuration)
