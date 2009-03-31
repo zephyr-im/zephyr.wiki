@@ -1,0 +1,9 @@
+= Inter-Realm =
+
+Specifically server-side interrealm, as opposed to clients that can talk to multiple realms, which will henceforth
+be referred to as "multirealm".
+
+Zephyr is an institution/enterprise scale "instant" messaging system, right?  Well, this is how you scale to multiple
+institutions.
+
+<place documentation here>
