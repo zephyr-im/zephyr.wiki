@@ -3,5 +3,5 @@
 
 *Kerberos V
 *Server-side interrealm
-*minimal [[I18n| I~~nternationalizatoin~~n]]
+*minimal [[I18n| Internationalization]]
 *merging the CMU zwgcplus packages
