@@ -20,8 +20,6 @@ the lowest-hanging fruit for the people I thought my initial audience would be.
 Authentication to the SVN repository is also via gssapi, but that won't matter to you unless
 you have a commit bit.
 
-Hey look, it's a [http://zephyr.1ts.org/export/2366/distribution/zephyr-3.0%7Ebeta.2362.tar.gz beta release]
-(md5sum = 996b3ac514c3d9ef8188fab21860b6a8, although not sure what good that does in a wiki...)
 == Wiki ==
 
 As all Wiki pages, this page is editable, this means that you can
