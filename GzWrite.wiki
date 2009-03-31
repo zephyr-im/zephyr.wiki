@@ -1,0 +1,3 @@
+= gzwrite = 
+
+A replacement for the old xzwrite, but with less horror.
