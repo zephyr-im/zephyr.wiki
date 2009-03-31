@@ -1,4 +1,5 @@
 = I~~nternationalizatio~~n =
+== (in-progress) #5 #6 #33 ==
 
 Zephyr's concession to internationalization basically consists of declaring character sets.
 
