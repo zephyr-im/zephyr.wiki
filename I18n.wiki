@@ -13,4 +13,4 @@ The next step is to have the tty output port convert to whatever the stated or d
 and the X11 driver to transliterate to 8859-1.
 
 (It would be nice if it just displayed wide characters, and there is a patch in the works for that, but given the
-available free time of the various people working on it, I'm not making any bets.)
+available free time of the various people working on it, I'm not making any bets.  Work-in-progress patch: [http://web.mit.edu/andersk/Public/zwgc-utf8-wip.patch])
