@@ -1,0 +1,5 @@
+
+== In-Library ZHM == 
+=== (proposed) #25 ===
+
+Move the send queue and server discovery (optionally) entirely into the library.  This would make WindowsZephyr much easier, and might make NatBusting simpler.
