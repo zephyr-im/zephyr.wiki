@@ -1,7 +1,6 @@
 = smartrealm =
 
-== (proposed) ==
-(see #22)
+== (proposed) #22 ==
 
 A way to make InterRealm scale.
 
