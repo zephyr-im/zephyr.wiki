@@ -1,0 +1,8 @@
+= Test Suites =
+== (proposed) #27 ==
+
+There are many possibilities, two that stick in my mind are:
+
+Unit tests that drive the library and possibly other things from python via ctypes.
+
+Functional tests that create a multi-server zephyr-realm (possibly with attendant kdc) via qemu.
