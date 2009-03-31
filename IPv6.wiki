@@ -1,7 +1,6 @@
 
 == IPv6 zephyr ==
-=== (proposed) ===
-(see #21)
+=== (proposed) #21 ===
 
 With [http://en.wikipedia.org/wiki/6to4 6to4], totally a cleaner alternative to NatBusting.
 
