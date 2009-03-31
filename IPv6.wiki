@@ -1,7 +1,12 @@
 
 == IPv6 zephyr ==
+=== (proposed) ===
+(see #21)
 
 With [http://en.wikipedia.org/wiki/6to4 6to4], totally a cleaner alternative to NatBusting.
+
+First steps have been made, by separating out the sender_addr from the zuid, and making clients aware
+that if it's 16 bytes long, it's an ipv6 address.  zwgc already uses getnameinfo for reverse lookups.
 
 A discussion between myself(<tt>kcr</tt>) (even depths) and <tt>raeburn</tt> (odd depths):
 
