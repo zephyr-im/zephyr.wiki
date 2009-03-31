@@ -1,0 +1,5 @@
+= AdministeringZephyr =
+
+This page should talk you through setup.
+
+But mostly it exists now to link to InterRealm.  (which is how you scale it past one enterprise/institution)
