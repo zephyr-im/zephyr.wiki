@@ -1,0 +1,7 @@
+
+== NatBusting == 
+=== (proposed) #28 ===
+
+If your NAT supports IDG, the library could presumably collude with your NAT and make sure that the
+outgoing port numbers and addresses in zephyrgrams are the port numbers that are visible from the
+zephyr servers.  *yawn*
