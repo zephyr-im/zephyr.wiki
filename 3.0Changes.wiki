@@ -1,0 +1,7 @@
+
+== version 3.0 brings you... ==
+
+*Kerberos V
+*Server-side interrealm
+*minimal [[I18n| I~~nternationalizatoin~~n]]
+*merging the CMU zwgcplus packages
