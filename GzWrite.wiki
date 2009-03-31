@@ -1,5 +1,6 @@
 
 == gzwrite == 
+=== (proposed) #19 ===
 
 A replacement for the old xzwrite, but with less horror.
 
