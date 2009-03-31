@@ -1,12 +1,21 @@
 = Zephyr =
 
-<Insert Good Current Description of what Zephyr is Here>
+ * Zephyr is an institutional/enterprise-scale distributed real-time messaging and notification system.
+ * Zephyr is a [wiki:ZephyrCulture culture].
+ * It is impossible to explain what Zephyr is, you must experience it for yourself.
+
+Zephyr 3.0 is [wiki:3.0Changes in progress].  Here's a 
+[http://zephyr.1ts.org/export/2366/distribution/zephyr-3.0%7Ebeta.2362.tar.gz beta release].
+(md5sum = 996b3ac514c3d9ef8188fab21860b6a8, although not sure what good that does in a wiki...)
+
+There are some FuturePlans.  There is very little current [ZephyrDocumentation documentation].
+You talk to zephyr with [wiki:ZephyrClients Zephyr clients].
+
+== note about this site ==
 
 Authentication to this site at the moment is via the HTTP NegotiateAuth extension and GSSAPI.
 I do want to expand this to openid and passwords in the not-to-distant future, but this was 
 the lowest-hanging fruit for the people I thought my initial audience would be.
-
-There are some FuturePlans.
 
 Authentication to the SVN repository is also via gssapi, but that won't matter to you unless
 you have a commit bit.
