@@ -8,3 +8,6 @@ They are many.
  * owl
  * zephyr.el / tzc
  * other emacs hacks
+
+Of course, these are all for UNIX-like platforms, which is approximately everything but Windows, which is appoximately
+everything. Unfortunately [wiki:WindowsZephyr Windows zephyr] is hard for some reason.
