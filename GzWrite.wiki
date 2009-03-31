@@ -2,3 +2,5 @@
 == gzwrite == 
 
 A replacement for the old xzwrite, but with less horror.
+
+Might also zctl-like things.
