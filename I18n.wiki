@@ -1,6 +1,6 @@
 
 == I<s>nternationalizatio</s>n ==
-=== (in-progress) #5 #6 #33 ===
+=== (in-progress) #5 #6 #10 #33 ===
 
 Zephyr's concession to internationalization basically consists of declaring character sets.
 
@@ -11,8 +11,10 @@ zwrite and zaway now have a -x option for specifying the outgoing character set.
 
 zwgc should get a similar option.  At the moment, it merely sticks a variable charset into the zwgc.desc context.
 That variable should be called notice_charset, and the deduced tty output charset should be in a variable called tty_charset,
-will of course be overridable by zwgc.desc.  Tty output will be transliterated from notice_charset to tty_charset.
-For now, the X11 driver will just transliterate from notice_charset to 8859-1.
+will of course be overridable by zwgc.desc.  Tty output will be transliterated from notice_charset to tty_charset. (#5)
+For now, the X11 driver will just transliterate from notice_charset to 8859-1. #6)
 
 (It would be nice if it just displayed wide characters, and there is a patch in the works for that, but given the
 available free time of the various people working on it, I'm not making any bets.  (Work-in-progress patch link copied to #33.)
+
+These conversion points are obviously kludgy, they would be less so if strings in zwgc.desc land could be seamlessly multibyte. (#10)
