@@ -16,4 +16,5 @@ For now, the X11 driver will just transliterate from notice_charset to 8859-1. #
 (It would be nice if it just displayed wide characters, and there is a patch in the works for that, but given the
 available free time of the various people working on it, I'm not making any bets.  (Work-in-progress patch link copied to #33.)
 
-These conversion points are obviously kludgy, they would be less so if strings in zwgc.desc land could be seamlessly multibyte. (#10)
+These conversion points are obviously kludgy, they would be less so if strings in zwgc.desc land could be seamlessly multibyte. (#10)  I'm currently thinking that the right approach is to make everything expect UTF-8 and convert all
+strings to UTF-8 when they enter zwgc.
