@@ -4,9 +4,9 @@
  * Zephyr is a [wiki:ZephyrCulture culture].
  * It is impossible to explain what Zephyr is, you must experience it for yourself.
 
-Zephyr 3.0 is [wiki:3.0Changes in progress].  Here's a 
-[http://zephyr.1ts.org/export/2366/distribution/zephyr-3.0%7Ebeta.2362.tar.gz beta release].
-(md5sum = 996b3ac514c3d9ef8188fab21860b6a8, although not sure what good that does in a wiki...)
+Zephyr 3.0 is [wiki:3.0Changes in progress].  Here's another
+[http://zephyr.1ts.org/export/2382/distribution/zephyr-3.0%7Ebeta.2380.tar.gz beta release].
+(md5sum = 21e0544bc3914a2031816c85638bab5d, although not sure what good that does in a wiki...)
 
 There are some FuturePlans.  There is very little current [ZephyrDocumentation documentation].
 You talk to zephyr with [wiki:ZephyrClients Zephyr clients].
