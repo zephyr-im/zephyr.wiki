@@ -15,4 +15,5 @@ svn export $TAG/zephyr $TMP/zephyr-$NEWVERSION
 DISTFILE=zephyr-${NEWVERSION}.tar.gz
 tar cvzf $TMP/$DISTFILE --exclude=debian -C $TMP zephyr-$NEWVERSION
 svn import $TMP/$DISTFILE svn://zephyr.1ts.org/distribution/$DISTFILE -m "release tarball of ${NEWVERSION}"
+md5sum $TMP/$DISTFILE
 </pre>
