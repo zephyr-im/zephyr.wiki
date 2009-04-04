@@ -260,8 +260,7 @@ Following are descriptions of the named header fields:
 		numfields beyond 17 (but see the note about
 		compatibility with buggy clients).
 
-Host manager control notices
-----------------------------
+=== Host manager control notices ===
 
 If the host manager receives a notice from the loopback address of
 kind STAT, it will respond with a notice of kind HMACK and with a
