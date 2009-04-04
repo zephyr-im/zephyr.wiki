@@ -163,13 +163,16 @@ Following are descriptions of the named header fields:
  uid::
 		A 12-byte zephyrascii structure consisting of:
 
-		4 bytes::
-				Client interface IP address, in
-				network byte order
-		8 bytes::
-				A per-client nonce (typically the
-				result of gettimeofday() treated as a
-				raw 64-bit value)
+{| border=1 class="simple"
+!4 bytes
+!Client interface IP address, in network byte order
+|}
+
+{| border=1 class="simple"
+!8 bytes
+!A per-client nonce (typically the result of gettimeofday() treated as a raw 64-bit value)
+|}
+
 
 		zwgc abuses the IP address part of the unique ID,
 		using it as the originating IP address of the message.
