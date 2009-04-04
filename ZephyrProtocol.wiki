@@ -72,19 +72,19 @@ example, the 32-bit value 1 would be encoded as "0x00000001".
 
 Following are descriptions of the named header fields:
 
-version::
+ version::
 		The string "ZEPH0.2", giving the major and minor
 		number of the packet.  The current implementation will
 		fail to interoperate if the major version is not 0,
 		and it ignores the minor version.
 
-numfields::
+ numfields::
 		A 4-byte zephyrascii quantity giving the number of
 		header fields.  Typically 17.  A numfields value
 		greater than 17 will trigger a bug in sufficiently old
 		Athena client code (prior to release 8.2).
 
-kind::
+ kind::
 		A 4-byte zephyrascii quantity telling the host manager
 		how to handle a packet.  Defined values are:
 
@@ -109,7 +109,7 @@ kind::
 		tell the host manager which acks to send to the client
 		program.
 
-uid::
+ uid::
 		A 12-byte zephyrascii structure consisting of:
 
 		4 bytes::
@@ -128,47 +128,47 @@ uid::
 		Acknowledgements contain the same uid as the packet
 		being acknowledged.
 
-port::
+ port::
 		A 2-byte zephyrascii quantity used by some types of
 		server control notices.
 
-authstatus::
+ authstatus::
 		A 4-byte zephyrascii quantity, with value 1 if the
 		packet is authenticated or 0 if not.
 
-authlen::
+ authlen::
 		A 4-byte zephyrascii quantity giving the length of the
 		raw krb4 authenticator.  If an entity other than a
 		client is creating the packet, this field will be set
 		to 0.
 
-authenticator::
+ authenticator::
 		The zephyrascii-encoded krb4 authenticator.  If an
 		entity other than a client is creating the packet,
 		this field will be set to "0x" (the zephyrascii
 		encoding of the empty string).
 
-class::
+ class::
 		The notice class.
 
-instance::
+ instance::
 		The notice instance.
 
-opcode::
+ opcode::
 		The notice opcode, used for server control messages.
 
-sender::
+ sender::
 		The notice sender.
 
-recipient::
+ recipient::
 		The notice recipient (with Kerberos realm).
 
-defaultformat::
+ defaultformat::
 		The notice default format (set by the sender and used
 		by zwgc; the host manager and server don't peek at
 		it).
 
-checksum::
+ checksum::
 		A 4-byte zephyrascii quantty giving the checksum of
 		the packet.  This field has to be filled in last.
 		Clients compute the checksum by taking the xor of the
@@ -184,7 +184,7 @@ checksum::
 		checksum on the header bytes before the checksum
 		field.
 
-multipart::
+ multipart::
 		Used for fragmenting message bodies across packets.  A
 		string "X/Y" where X is a decimal number giving the
 		offset of this fragment within the message body (0 for
@@ -195,13 +195,13 @@ multipart::
 		fragmentation is a client-to-client process; the host
 		manager and server just forward fragments around.
 
-multiuid::
+ multiuid::
 		The uid of the first fragment of a message.  (For
 		unfragmented messages, this has the same value as the
 		uid field.)  Also not used by the server or host
 		manager.
 
-<other fields>::
+ <other fields>::
 		Other fields may be added to the header by increasing
 		numfields beyond 17 (but see the note about
 		compatibility with buggy clients).
