@@ -3,7 +3,7 @@
 
 Zephyr's concession to internationalization basically consists of declaring character sets.
 
-[wiki:3.0Changes Version 3.0] adds two new header fields fields, the second of which is a 16-bit number (kind of a waste really), that represents the MibEnum number of a character set. (Go look it up at IANA.ORG).  In practice
+[wiki:3.0Changes Version 3.0] adds two new header fields, the second of which is a 16-bit number (kind of a waste really), that represents the MibEnum number of a character set. (Go look it up at IANA.ORG).  In practice
 this MUST be either 0 (for Unspecified), 4 for ISO-8859-1 (The defacto standard in most current zephyr usage), or 106 for UTF-8 (the only reasonable thing going forward if the payload is representing text).
 
 zwrite and zaway now have a -x option for specifying the outgoing character set.
