@@ -13,6 +13,7 @@ functionname(short arglist)
 {
     if (condition) {
         /* braces on the line with the control statement */
+        (casts *)hug_the_cast_identifier();
     }
 }
 
