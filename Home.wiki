@@ -2,7 +2,7 @@
 == Zephyr ==
 
 *Zephyr is an institutional/enterprise-scale distributed real-time messaging and notification system.
-*Zephyr is a [[ZephyrCulture| culture]].
+*Zephyr's design choices seem to imbue it with a specific [[ZephyrCulture| culture]].
 *It is impossible to explain what Zephyr is, you must experience it for yourself.
 
 Zephyr 3.0 is [[3.0Changes| in progress]].  Here's another
