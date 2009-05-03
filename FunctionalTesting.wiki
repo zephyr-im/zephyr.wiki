@@ -1,0 +1,13 @@
+= Functional Testing =
+
+Cons up various combinations of KDCs and zephyr servers in qemu, and hook them together.
+
+Current work uses the realmname TEST.1TS.ORG and 172.16.0.0/16, but it really ought to use
+EXAMPLE.COM and 192.0.2.0/24 (TEST_NET).
+
+rfc 3330:
+   192.0.2.0/24 - This block is assigned as "TEST-NET" for use in
+   documentation and example code.  It is often used in conjunction with
+   domain names example.com or example.net in vendor and protocol
+   documentation.  Addresses within this block should not appear on the
+   public Internet.
