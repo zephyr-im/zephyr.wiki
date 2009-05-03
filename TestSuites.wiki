@@ -12,4 +12,4 @@ Unit tests that drive the library and possibly other things from python via ctyp
 **project 2: make <tt>server/*</tt> into a library and build the same kind of tests around it.
 **<s>evil plot 2a: run a server that is an outer shell of python around the wrapped functions... and gradually substitute more pure python, working inwards</s>
 
-Functional tests that create a multi-server zephyr-realm (possibly with attendant kdc) via qemu.
+FunctionalTesting that creates a multi-server zephyr-realm (possibly with attendant kdc) via qemu.
