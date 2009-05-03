@@ -1,0 +1,8 @@
+
+== Zephyr Development ==
+
+There are loose CodingStandards and some notes on ReleaseProcedure.
+
+The repository is at svn://zephyr.1ts.org/ and uses GSSAPI for authentication.
+
+There is some ongoing work on FunctionalTesting.
