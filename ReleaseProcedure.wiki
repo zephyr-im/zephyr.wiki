@@ -6,7 +6,10 @@ Mostly notes to myself, will be a shell script soon:
 <pre>
 svn up # moron
 VERSION=$(dpkg-parsechangelog | awk '$1=="Version:" { print $2 }')
-REVISION=$(svn info | awk '$1=="Revision:" { print $2 }')
+{| border=1 class="simple"
+! git svn info) / awk '$1=="Revision:" { print $2 }')
+|}
+
 NEWVERSION=$(echo $VERSION | sed -e "s/^[0-9]://;s/\.HEAD/.$REVISION/")
 TAG=svn://zephyr.1ts.org/branches/$NEWVERSION
 svn cp svn://zephyr.1ts.org/trunk@$REVISION $TAG -m "tag $NEWVERSION"
