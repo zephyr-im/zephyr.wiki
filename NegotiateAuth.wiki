@@ -26,3 +26,4 @@ Currently configured remote realms on the server end:
 *THOK.ORG
 *DEMENTIA.ORG
 *GRAND.CENTRAL.ORG
+*CLUB.CC.CMU.EDU
