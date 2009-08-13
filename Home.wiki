@@ -5,8 +5,8 @@
  * It is impossible to explain what Zephyr is, you must experience it for yourself.
 
 Zephyr 3.0 is [wiki:3.0Changes in progress].  Here's a
-[http://zephyr.1ts.org/export/2519/distribution/zephyr-3.0%7Erc.2517.tar.gz release candidate]!
-(md5sum = 2da4fe0e4dcfef94fcdc022b9eda1fe9, although not sure what good that does in a wiki...)
+[http://zephyr.1ts.org/export/2533/distribution/zephyr-3.0%7Erc.2531.tar.gz release candidate]!
+(md5sum = a9086c8fd6da74443ddf96788aa55712, although not sure what good that does in a wiki...)
 
 There are some FuturePlans.  There is very little current [ZephyrDocumentation documentation].
 You talk to zephyr with [wiki:ZephyrClients Zephyr clients].
