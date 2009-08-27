@@ -8,6 +8,7 @@ They are many.
 *vt
 *owl
 *zephyr.el / tzc
+*some versions of Pidgin
 *other emacs hacks
 
 Of course, these are all for UNIX-like platforms, which is approximately everything but Windows, which is appoximately
