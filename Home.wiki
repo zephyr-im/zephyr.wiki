@@ -4,7 +4,7 @@
  * Zephyr's design choices seem to imbue it with a specific [wiki:ZephyrCulture culture].
  * It is impossible to explain what Zephyr is, you must experience it for yourself.
 
-Zephyr has been [http://zephyr.1ts.org/export/HEAD/distribution/zephyr-3.0.tar.gz released.] (md5sum 083824d15cbfbf12a03224a96a92bec3).   Zephyr 3.0 brings you:
+Zephyr has been [http://zephyr.1ts.org/export/2552/distribution/zephyr-3.0.tar.gz released.] (md5sum 083824d15cbfbf12a03224a96a92bec3).   Zephyr 3.0 brings you:
 
  * Kerberos V
  * Server-side interrealm
