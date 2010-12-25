@@ -15,8 +15,8 @@ Zephyr has been [http://zephyr.1ts.org/export/2552/distribution/zephyr-3.0.tar.g
 There are some FuturePlans.  There is very little current [ZephyrDocumentation documentation].
 You talk to zephyr with [[ZephyrClients| Zephyr clients]].
 
-There is a another [http://zephyr.1ts.org/export/2618/distribution/zephyr-3.0.1~rc.2616.tar.gz release candidate]
-(md5sum 4bfe12a29f1736da048a424863110562)
+There is a another [http://zephyr.1ts.org/export/2625/distribution/zephyr-3.0.1~rc.2623.tar.gz release candidate]
+(md5sum 3716b6fd33421e0c09bd1c12bd292fb2)
 of version 3.0.1 with some bugfixes available.
 
 === note about this site ===
