@@ -11,7 +11,7 @@ Zephyr has been [http://zephyr.1ts.org/export/2552/distribution/zephyr-3.0.tar.g
  * minimal [wiki:I18n Internationalization]
  * merging the CMU zwgcplus packages
 
-To receive release announcements and other important mailings, sign up for the [http://mailman.mit.edu/mailman/listinfo/zephyr zephyr-announce] mailing list.
+To receive release announcements and other important mailings, sign up for the [http://mailman.mit.edu/mailman/listinfo/zephyr-announce zephyr-announce] mailing list.
 
 There are some FuturePlans.  There is very little current [ZephyrDocumentation documentation].
 You talk to zephyr with [wiki:ZephyrClients Zephyr clients].
