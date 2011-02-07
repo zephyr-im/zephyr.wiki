@@ -16,8 +16,8 @@ To receive release announcements and other important mailings, sign up for the [
 There are some FuturePlans.  There is very little current [ZephyrDocumentation documentation].
 You talk to zephyr with [wiki:ZephyrClients Zephyr clients].
 
-There is a another [http://zephyr.1ts.org/export/2625/distribution/zephyr-3.0.1~rc.2623.tar.gz release candidate]
-(md5sum 3716b6fd33421e0c09bd1c12bd292fb2)
+There is a likely final [http://zephyr.1ts.org/export/2632/distribution/zephyr-3.0.1~rc.2630.tar.gz release candidate]
+(md5sum 21a62d1727edff453791390810cbc636)
 of version 3.0.1 with some bugfixes available.
 
 == note about this site ==
