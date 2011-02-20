@@ -21,7 +21,7 @@ If you '''know you have customized your zwgc.desc''', look for code that looks l
         put
         exit
 </pre>
-Add the following code before it, to use your own formats instead of trusting the zephyrgram:
+Replace it with something like this:
 <pre>
 
   if (downcase($class) == "filsys" and downcase($opcode) == "shutdown") then
@@ -44,6 +44,11 @@ Add the following code before it, to use your own formats instead of trusting th
     set format = "Class $class, Instance $instance:\nTo: @bold($recipient) "+
       "at $time $date\nFrom: @bold($1) <$sender>\n\n$2"
   endif
+
+        print "(Authentication: @bold("+$aval+") from host: "+$fromhost+")\n"
+        print substitute($format)
+        put
+        exit
 </pre>
 
 ==== Other clients ====
