@@ -44,11 +44,12 @@ Replace it with something like this:
       "at $time $date\nFrom: @bold($1) <$sender>\n\n$2"
   endif
 
-        print "(Authentication: @bold("+$aval+") from host: "+$fromhost+")\n"
-        print substitute($format)
-        put
-        exit
+  print "(Authentication: @bold("+$aval+") from host: "+$fromhost+")\n"
+  print substitute($format)
+  put
+  exit
 }}}
+(taken from a recent /etc/zephyr/zwgc.desc)
 
 === Other clients ===
 Please ask `-c help -i zephyr` on the ATHENA realm.
