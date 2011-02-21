@@ -12,8 +12,11 @@ SmartRealm
 
 == Tickets by era ==
 
-=== 3.0 release ===
-[[TicketQuery(milestone=3.0 release)]]
+=== 3.0.1 release ===
+[[TicketQuery(milestone=3.0.1 release)]]
+
+=== 3.1 release ===
+[[TicketQuery(milestone=3.1 release)]]
 
 === medium term ===
 [[TicketQuery(milestone=medium term)]]
@@ -23,3 +26,7 @@ SmartRealm
 
 === in the grim darkness of the far future there is only zephyr ===
 [[TicketQuery(milestone=grim darkness of the far future)]]
+
+== History ==
+=== 3.0 release ===
+[[TicketQuery(milestone=3.0 release)]]
