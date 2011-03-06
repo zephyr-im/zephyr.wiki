@@ -4,6 +4,9 @@
  * Zephyr's design choices seem to imbue it with a specific [wiki:ZephyrCulture culture].
  * It is impossible to explain what Zephyr is, you must experience it for yourself.
 
+Zephyr 3.0.1 has been [http://zephyr.1ts.org/export/2642/distribution/zephyr-3.0.1.tar.gz released.] (sha512sum     93fcfdad3aa165ab5effbdfb97608333c67e10b2c43ef70fb873545978f1810804039459578242b97569fe10ab52a54bfcb78859a1caa87a91986a879f2f9c9e).  Zephyr 3.0.1 brings you
+a bunch of super-exciting bugfixes that there is not room in this margin to describe.
+
 Zephyr has been [http://zephyr.1ts.org/export/2552/distribution/zephyr-3.0.tar.gz released.] (md5sum 083824d15cbfbf12a03224a96a92bec3).   Zephyr 3.0 brings you:
 
  * Kerberos V
