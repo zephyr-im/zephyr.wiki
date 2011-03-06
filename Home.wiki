@@ -20,10 +20,6 @@ To receive release announcements and other important mailings, sign up for the [
 There are some FuturePlans.  There is very little current [ZephyrDocumentation documentation].
 You talk to zephyr with [[ZephyrClients| Zephyr clients]].
 
-There is a very likely final [http://zephyr.1ts.org/export/2639/distribution/zephyr-3.0.1~rc.2637.tar.gz release candidate]
-(SHA-512 a7e24bb65cc8b51d83785285378d6195151e11d77535f5a048b70c1daebec01809c595fda760eeec5d335de082dec9556b31f8808814bd20b7b6b50339ffa1f2)
-of version 3.0.1 with some bugfixes available.
-
 === note about this site ===
 
 Authentication to this site at the moment is via the HTTP NegotiateAuth extension and GSSAPI.
