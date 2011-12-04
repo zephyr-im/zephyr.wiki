@@ -6,9 +6,13 @@ Trac supports using ''reStructuredText'' (RST) as an alternative to wiki markup 
 From the reStucturedText webpage:
  "''reStructuredText is an easy-to-read, what-you-see-is-what-you-get plaintext markup syntax and parser   system. It is useful for in-line program documentation (such as Python docstrings), for quickly creating  simple web pages, and for standalone documents. reStructuredText is designed for extensibility for  specific application domains. ''"
 
+If you want a file from your Subversion repository be displayed as reStructuredText in Trac's source browser, set <tt>text/x-rst</tt> as value for the Subversion property <tt>svn:mime-type</tt>. See [trac:source:/trunk/INSTALL this example].
+
 ==== Requirements ====
 Note that to activate RST support in Trac, the python docutils package must be installed. 
 If not already available on your operating system, you can download it at the [http://docutils.sourceforge.net/rst.html RST Website].
+
+Install docutils using <tt>easy_install docutils</tt>. Do not use the package manager of your OS (e.g. <tt>apt-get install python-docutils</tt>), because Trac will not find docutils then.
 
 ==== More information on RST ====
 
@@ -22,102 +26,164 @@ To specify that a block of text should be parsed using RST, use the ''rst'' proc
 
 ==== TracLinks in reStructuredText ====
 
-*Trac provides a custom RST reference-directive 'trac' to allow TracLinks from within RST text.
+*Trac provides a custom RST directive <tt>trac::</tt> to allow TracLinks from within RST text.
+{| border=1 class="simple"
+!= Wiki Markup 
+!= Display 
+|}
 
- Example:
- <pre>
- <pre>
- #rst
- This is a reference to |a ticket|
+   <pre>#td
+     <pre>
+     <pre>
+     #rst
+     This is a reference to |a ticket|
 
- .. |a ticket| trac:: #42
- </pre>
- </pre>
+     .. |a ticket| trac:: #42
+     </pre>
+     </pre>
+   </pre>
+   <pre>#td
+     <pre>
+     #rst
+     This is a reference to |a ticket|
 
- For a complete example of all uses of the ''trac''-directive, please see WikiRestructuredTextLinks. 
+     .. |a ticket| trac:: #42
+     </pre>
+   </pre>
 
+*Trac allows an even easier way of creating TracLinks in RST, using the custom <tt>:trac:</tt> role.
+{| border=1 class="simple"
+!= Wiki Markup 
+!= Display 
+|}
 
-*Trac allows an even easier way of creating TracLinks in RST, using the custom '':trac:'' link naming scheme.
+   <pre>#td
+     <pre>
+     <pre>
+     #rst
+     This is a reference to ticket <tt>#12</tt>:trac:
 
- Example:
- <pre>
- <pre>
- #rst
- This is a reference to ticket <tt>#12</tt>:trac:
+     To learn how to use Trac, see <tt>TracGuide</tt>:trac:
+     </pre>
+     </pre>
+   </pre>
+   <pre>#td
+     <pre>
+     #rst
+     This is a reference to ticket <tt>#12</tt>:trac:
 
- To learn how to use Trac, see <tt>TracGuide</tt>:trac:
- </pre>
- </pre>
+     To learn how to use Trac, see <tt>TracGuide</tt>:trac:
+     </pre>
+   </pre>
+
+ For a complete example of all uses of the <tt>:trac:</tt> role, please see WikiRestructuredTextLinks. 
+
 
 ==== Syntax highlighting in reStructuredText ====
 
-There is a directive for doing TracSyntaxColoring in ReST as well. The directive is called
+There is a directive for doing TracSyntaxColoring in RST as well. The directive is called
 code-block
 
-Example
+{| border=1 class="simple"
+!= Wiki Markup 
+!= Display 
+|}
 
-<pre>
-<pre>
-#rst
+<pre>#td
+  <pre>
+  <pre>
+  #rst
 
-.. code-block:: python
+  .. code-block:: python
 
- class Test:
+     class Test:
 
-    def TestFunction(self):
-        pass
-
+         def TestFunction(self):
+             pass
+  
+  </pre>
+  </pre>
 </pre>
+<pre>#td
+  <pre>
+  #rst
+
+  .. code-block:: python
+
+     class Test:
+
+         def TestFunction(self):
+             pass
+
+  </pre>
 </pre>
-
-Will result in the below.
-
-<pre>
-#rst
-
-.. code-block:: python
-
- class Test:
-
-    def TestFunction(self):
-        pass
-
-</pre>
+Note the need to indent the code at least one character after the <tt>.. code-block</tt> directive.
 
 ==== Wiki Macros in reStructuredText ====
 
-For doing [WikiMacros Wiki Macros] in ReST you use the same directive as for syntax highlighting i.e
-code-block. To work you must use a version of trac that has #801 applied. 
+For doing [WikiMacros Wiki Macros] in RST you use the same directive as for syntax highlighting i.e code-block.
 
-==== Wiki Macro Example ====
+{| border=1 class="simple"
+!= Wiki Markup 
+!= Display 
+|}
 
-<pre>
-<pre>
-#rst
+<pre>#td
+  <pre>
+  <pre>
+  #rst
 
-.. code-block:: RecentChanges
+  .. code-block:: RecentChanges
 
-   Trac,3
+     Trac,3
 
+  </pre>
+  </pre>
 </pre>
+<pre>#td
+  <pre>
+  #rst
+
+  .. code-block:: RecentChanges
+
+     Trac,3
+
+  </pre>
 </pre>
 
-Will result in the below:
+Or a more concise Wiki Macro like syntax is also available, using the <tt>:code-block:</tt> role:
 
-     [[RecentChanges(Trac,3)]]
+{| border=1 class="simple"
+!= Wiki Markup 
+!= Display 
+|}
 
-Or a more concise Wiki Macro like syntax is also available:
+<pre>#td
+  <pre>
+  <pre>
+  #rst
 
-<pre>
-<pre>
-#rst
-
-:code-block:<tt>RecentChanges:Trac,3</tt>
+  :code-block:<tt>RecentChanges:Trac,3</tt>
+  </pre>
+  </pre>
 </pre>
+<pre>#td
+  <pre>
+  #rst
+
+  :code-block:<tt>RecentChanges:Trac,3</tt>
+  </pre>
 </pre>
 
-==== Bigger ReST Example ====
+==== Bigger RST Example ====
 The example below should be mostly self-explanatory:
+
+{| border=1 class="simple"
+!= Wiki Markup 
+!= Display 
+|}
+
+<pre>#td
 <pre>
 #html
 <pre class="wiki"><pre>
@@ -147,9 +213,8 @@ See also ticket <tt>#42</tt>:trac:.
 .. _webpage: http://docutils.sourceforge.net/rst.html
 </pre></pre>
 </pre>
-
-
-Results in:
+</pre>
+<pre>#td
 <pre>
 #rst
 FooBar Header
@@ -176,7 +241,7 @@ See also ticket <tt>#42</tt>:trac:.
 
 .. _webpage: http://docutils.sourceforge.net/rst.html
 </pre>
-
+</pre>
 
 ----
 See also: WikiRestructuredTextLinks, WikiProcessors, WikiFormatting

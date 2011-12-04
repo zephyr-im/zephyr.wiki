@@ -10,7 +10,7 @@ If your encoding is not UTF-8, you can use [[TracModPython| mod_python]] to hand
    default_charset = gbk
 in trac.ini.
 
-You also must make sure that your [[DatabaseBackend| database backend]] stores its data in UTF-8; otherwise strange things will happen.
+You also must make sure that your [trac:DatabaseBackend database backend] stores its data in UTF-8; otherwise strange things will happen.
 
 To convert your database to UTF-8, the easiest way is to dump the database, convert the dump into UTF-8 and then import the converted dump back into the database.<br>
 You can use [http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html iconv] to convert the dump.
@@ -114,4 +114,4 @@ Trac แสดงภาษาไทยได้อย่างถูกต้อ
 ٹریک اردو بھی سپورٹ کرتا ہے۔
 
 ==== Vietnamese ====
-Viết tiếng Việt cũng được. Nhưng search từ tiếng Việt thì không bôi vàng được. (Keyword(s) in Vietnamese search result can not be hightlighted !!!!).
+Viết tiếng Việt cũng được.

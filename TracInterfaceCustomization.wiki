@@ -15,7 +15,7 @@ The logo or icon image should be put in a folder named "htdocs" in your project'
 Now configure the appropriate section of your [[TracIni| trac.ini]]:
 
 ==== Logo ====
-Change the <tt>src</tt> setting to <tt>site/</tt> followed by the name of your image file.  The <tt>width</tt> and <tt>height</tt> settings should be modified to match your image's dimensions (the Trac chrome handler uses "<tt>site/</tt>" for files within the project directory <tt>htdocs</tt> and "<tt>common/</tt>" for the common ones).
+Change the <tt>src</tt> setting to <tt>site/</tt> followed by the name of your image file.  The <tt>width</tt> and <tt>height</tt> settings should be modified to match your image's dimensions (the Trac chrome handler uses "<tt>site/</tt>" for files within the project directory <tt>htdocs</tt> and "<tt>common/</tt>" for the common ones). Note that 'site/' is not a placeholder for your project name, it is the actual prefix that should be used (literally). For example, if your project is named 'sandbox', and the image file is 'red_logo.gif' then the 'src' setting would be 'site/red_logo.gif', not 'sandbox/red_logo.gif'.
 
 <pre>
 [header_logo]
@@ -40,6 +40,13 @@ Note though that this icon is ignored by Internet Explorer, which only accepts a
 icon = /favicon.ico
 </pre>
 
+Should your browser have issues with your favicon showing up in the address bar, you may put a "?" (less the quotation marks) after your favicon file extension. 
+
+<pre>
+[project]
+icon = /favicon.ico?
+</pre>
+
 === Custom Navigation Entries ===
 The new [mainnav] and [metanav] can now be used to customize the text and link used for the navigation items, or even to disable them (but not for adding new ones).
 
@@ -55,12 +62,12 @@ help = disabled
 
 See also TracNavigation for a more detailed explanation of the mainnav and metanav terms.
 
-=== Site Appearance ===
+=== Site Appearance === #SiteAppearance
 
 Trac is using [http://genshi.edgewall.org Genshi] as the templating engine. Documentation is yet to be written, in the meantime the following tip should work.
 
 Say you want to add a link to a custom stylesheet, and then your own
-header and footer.  Create a file <tt>/path/to/env/templates/site.html</tt> or <tt>/path/to/inherit/option/templates_dir/site.html</tt>, with contents like this:
+header and footer. Save the following content as 'site.html' inside your projects templates directory (each Trac project can have their own site.html), e.g. <tt>/path/to/env/templates/site.html</tt>:
 
 <pre>
 #xml
@@ -90,7 +97,14 @@ header and footer.  Create a file <tt>/path/to/env/templates/site.html</tt> or <
   </body>
 </html>
 </pre>
-Note that this references your environment's <tt>htdocs/style.css</tt>.
+
+Those who are familiar with XSLT may notice that Genshi templates bear some similarities. However, there are some Trac specific features - for example '''${href.chrome('site/style.css')}''' attribute references template placed into environment's ''htdocs/''  In a similar fashion '''${chrome.htdocs_location}''' is used to specify common ''htdocs/'' directory from Trac installation.
+
+<tt>site.html</tt> is one file to contain all your modifications. It usually works by the py:match (element or attribute), and it allows you to modify the page as it renders - the matches hook onto specific sections depending on what it tries to find
+and modify them.
+See [http://groups.google.com/group/trac-users/browse_thread/thread/70487fb2c406c937/ this thread] for a detailed explanation of the above example <tt>site.html</tt>.
+A site.html can contain any number of such py:match sections for whatever you need to modify. This is all [http://genshi.edgewall.org/ Genshi], so the docs on the exact syntax can be found there.
+
 
 Example snippet of adding introduction text to the new ticket form (hide when preview):
 
@@ -104,7 +118,13 @@ Example snippet of adding introduction text to the new ticket form (hide when pr
 </form>
 </pre>
 
-If the environment is upgraded from 0.10 and a <tt>site_newticket.cs</tt> file already exists, it can actually be loaded by using a workaroud - providing it contains no ClearSilver processing. In addition, as only one element can be imported, the content needs some sort of wrapper such as a <tt><div></tt> block or other similar parent container. The XInclude namespace must be specified to allow includes, but that can be moved to document root along with the others:
+This example illustrates a technique of using '''<tt>req.environ['PATH_INFO']</tt>''' to limit scope of changes to one view only. For instance, to make changes in site.html only for timeline and avoid modifying other sections - use  ''<tt>req.environ['PATH_INFO'] == '/timeline'</tt>'' condition in <py:if> test.
+
+More examples snippets for <tt>site.html</tt> can be found at [trac:wiki:CookBook/SiteHtml CookBook/SiteHtml].
+
+Example snippets for <tt>style.css</tt> can be found at [trac:wiki:CookBook/SiteStyleCss CookBook/SiteStyleCss].
+
+If the environment is upgraded from 0.10 and a <tt>site_newticket.cs</tt> file already exists, it can actually be loaded by using a workaround - providing it contains no ClearSilver processing. In addition, as only one element can be imported, the content needs some sort of wrapper such as a <tt><div></tt> block or other similar parent container. The XInclude namespace must be specified to allow includes, but that can be moved to document root along with the others:
 <pre>
 #xml
 <form py:match="div[@id='content' and @class='ticket']/form" py:attrs="select('@*')"
@@ -118,7 +138,8 @@ If the environment is upgraded from 0.10 and a <tt>site_newticket.cs</tt> file a
 
 Also note that the <tt>site.html</tt> (despite its name) can be put in a common templates directory - see the <tt>[inherit] templates_dir</tt> option. This could provide easier maintainence (and a migration path from 0.10 for larger installations) as one new global <tt>site.html</tt> file can be made to include any existing header, footer and newticket snippets.
 
-=== Project List ===
+=== Project List === #ProjectList
+
 You can use a custom Genshi template to display the list of projects if you are using Trac with multiple projects.  
 
 The following is the basic template used by Trac to display a list of links to the projects.  For projects that could not be loaded it displays an error message. You can use this as a starting point for your own index template.
@@ -151,6 +172,11 @@ The following is the basic template used by Trac to display a list of links to t
 
 Once you've created your custom template you will need to configure the webserver to tell Trac where the template is located (pls verify ... not yet changed to 0.11):
 
+For [[TracModWSGI| mod_wsgi]]:
+<pre>
+os.environ['TRAC_ENV_INDEX_TEMPLATE'] = '/path/to/template'
+</pre>
+
 For [[TracFastCgi| FastCGI]]:
 <pre>
 FastCgiConfig -initial-env TRAC_ENV_PARENT_DIR=/parent/dir/of/projects \
@@ -159,6 +185,7 @@ FastCgiConfig -initial-env TRAC_ENV_PARENT_DIR=/parent/dir/of/projects \
 
 For [[TracModPython| mod_python]]:
 <pre>
+PythonOption TracEnvParentDir /parent/dir/of/projects
 PythonOption TracEnvIndexTemplate /path/to/template
 </pre>
 
@@ -178,6 +205,20 @@ $ export TRAC_ENV_INDEX_TEMPLATE=/path/to/template
 #sh
 $ set TRAC_ENV_INDEX_TEMPLATE=/path/to/template
    </pre>
+
+=== Project Templates ===
+
+The appearance of each individual Trac environment (that is, instance of a project) can be customized independently of other projects, even those hosted by the same server. The recommended way is to use a <tt>site.html</tt> template (see [#SiteAppearance]) whenever possible. Using <tt>site.html</tt> means changes are made to the original templates as they are rendered, and you should not normally need to redo modifications whenever Trac is upgraded. If you do make a copy of <tt>theme.html</tt> or any other Trac template, you need to migrate your modifiations to the newer version - if not, new Trac features or bug fixes may not work as expected.
+
+With that word of caution, any Trac template may be copied and customized. The default Trac templates are located inside the installed Trac egg (<tt>/usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates, .../trac/ticket/templates, .../trac/wiki/templates, ++</tt>). The [#ProjectList] template file is called <tt>index.html</tt>, while the template responsible for main layout is called <tt>theme.html</tt>. Page assets such as images and CSS style sheets are located in the egg's <tt>trac/htdocs</tt> directory.
+
+However, do not edit templates or site resources inside the Trac egg - installing Trac again can completely delete your modifications. Instead use one of two alternatives:
+*For a modification to one project only, copy the template to project <tt>templates</tt> directory.
+*For a modification shared by several projects, copy the template to a shared location and have each project point to this location using the <tt>[inherit] templates_dir =</tt> trac.ini option.
+
+Trac resolves requests for a template by first looking inside the project, then in any inherited templates location, and finally inside the Trac egg.
+
+Trac caches templates in memory by default to improve performance. To apply a template you need to restart the server.
 
 ----
 See also TracGuide, TracIni

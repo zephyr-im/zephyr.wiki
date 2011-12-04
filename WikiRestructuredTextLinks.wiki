@@ -1,13 +1,13 @@
 
 == TracLinks in reStructuredText ==
 
-This document illustrates how to use the <tt><tt>..trac::</tt></tt> directive in reStructureThe page is written like
+This document illustrates how to use the <tt>:trac:</tt> role in reStructuredText. The page is written like:
 
 <pre>
 <pre>
 #rst 
-
 Examples:
+
 *Tickets: :trac:<tt>#1</tt> or :trac:<tt>ticket:1</tt>
 *Ticket comments: :trac:<tt>comment:ticket:1:2</tt>
 *Reports: :trac:<tt>{1}</tt> or :trac:<tt>report:1</tt>
@@ -21,6 +21,9 @@ Examples:
 *A specific file revision: :trac:<tt>source:/trunk/COPYING@200</tt>
 *A particular line of a specific file revision: :trac:<tt>source:/trunk/COPYING@200#L25</tt>
 
+An explicit label can be specified, separated from the link by a space:
+
+*See :trac:<tt>#1 ticket 1</tt> and the :trac:<tt>source:trunk/COPYING license</tt>.
 </pre>
 </pre>
 
@@ -28,8 +31,8 @@ Provided you have docutils installed, the above block will render as:
 ----
 <pre>
 #rst 
-
 Examples:
+
 *Tickets: :trac:<tt>#1</tt> or :trac:<tt>ticket:1</tt>
 *Ticket comments: :trac:<tt>comment:ticket:1:2</tt>
 *Reports: :trac:<tt>{1}</tt> or :trac:<tt>report:1</tt>
@@ -43,30 +46,31 @@ Examples:
 *A specific file revision: :trac:<tt>source:/trunk/COPYING@200</tt>
 *A particular line of a specific file revision: :trac:<tt>source:/trunk/COPYING@200#L25</tt>
 
+An explicit label can be specified, separated from the link by a space:
+
+*See :trac:<tt>#1 ticket 1</tt> and the :trac:<tt>source:trunk/COPYING license</tt>.
 </pre>
 ----
 
-Note also that any of the above could have been written using the alternate syntax for roles:
+Note also that any of the above could have been written using substitution references and the <tt>trac::</tt> directive:
 <pre>
 <pre>
 #rst
+See |ticket123|.
 
-See _<tt>ticket:123</tt>
-
- .. trac:: ticket:123 Ticket 123
+ .. |ticket123| trac:: ticket:123 this ticket
 </pre>
 </pre>
+
+This renders as:
 ----
 
 <pre>
 #rst
+See |ticket123|.
 
-See _<tt>ticket:123</tt>
-
-.. trac:: ticket:123 Ticket 123
+ .. |ticket123| trac:: ticket:123 this ticket
 </pre>
-----
-The above form has the additional benefit of allowing you to specify an explicit label for the link.
 
 ----
 See also: WikiRestructuredText, TracLinks
