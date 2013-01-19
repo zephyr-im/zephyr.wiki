@@ -19,6 +19,8 @@ functionname(short arglist)
 |}
 
     }
+
+    return unparenthesized_expression;
 }
 
 return_type *
