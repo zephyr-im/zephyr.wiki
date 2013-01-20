@@ -30,3 +30,5 @@ otherfunction(long arglist,
 In general, if you can avoid using the C preprocessor, do so.  enum makes a reasonable substitute for #defined constants,
 and if your compiler isn't clever about inline functions, get a better compiler.
 
+ALSO RANDOM TRAILING WHITESPACE MAKES CODER ANGRY.  YOU NOT LIKE CODER WHEN CODER ANGRY.  CODER SMASH.
+
