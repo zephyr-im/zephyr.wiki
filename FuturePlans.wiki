@@ -13,6 +13,9 @@ SmartRealm
 
 === Tickets by era ===
 
+==== 3.2 release ====
+[[TicketQuery(milestone=3.2 release)]]
+
 ==== 3.1 release ====
 [[TicketQuery(milestone=3.1 release)]]
 
