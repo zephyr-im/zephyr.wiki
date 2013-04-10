@@ -32,7 +32,14 @@ the lowest-hanging fruit for the people I thought my initial audience would be.
 Authentication to the SVN repository is also via gssapi, but that won't matter to you unless
 you have a commit bit.
 
-This site now uses the [http://www.1ts.org/ca.1ts.org.crt certificate authority] ([http://www.1ts.org/ca.1ts.org.crt.asc signature]).
+This site now uses the 1ts.org [http://www.1ts.org/ca.1ts.org.crt certificate authority] ([http://www.1ts.org/ca.1ts.org.crt.asc signature]).
+
+=== note about names ===
+
+Project Athena, Athena, Athena MUSE, Discuss, Hesiod, Kerberos,
+Moira, and Zephyr are trademarks of the Massachusetts Institute of
+Technology (MIT).  No commercial use of these trademarks may be made
+without prior written permission of MIT.
 
 === Wiki ===
 
