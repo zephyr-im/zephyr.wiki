@@ -5,6 +5,8 @@
 *Zephyr's design choices seem to imbue it with a specific [[ZephyrCulture| culture]].
 *It is impossible to explain what Zephyr is, you must experience it for yourself.
 
+Zephyr 3.1-beta0 has bee [http://zephyr.1ts.org/files/zephyr-3.1-beta0.tar.gz tossed over the wall], as an interim bugfix release.  (sha512sum 575265ed0507d0382623280bf3bbc14354b688a0ace622c352f4c7d2276f02f81788abc145ef19fc661c317d649cfe104c0037120653be37c08dffe26ed2631d)
+
 Zephyr 3.0.2 has been [http://zephyr.1ts.org/files/zephyr-3.0.2.tar.gz released.] (sha512sum 6e821f571903e4d685a10459171a288601061f8a0c5fefdbf1f35821e8130ee0a9f841c1b3f4caf96cc12bda310461c9df808a2fd12920ffb3a066a3c91dd7df).
 Zephyr 3.0.2 makes the ss library optional, rototills the autogoo, [changeset:f276622/zephyr fixes] an icky bug in the interrealm code, and lives in [http://zephyr.1ts.org/browser/zephyr git] (<tt>git clone git://zephyr.1ts.org/zephyr.git</tt>).
 
