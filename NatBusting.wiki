@@ -2,8 +2,8 @@
 == NatBusting == 
 === (proposed) #28 ===
 
-If your NAT supports IDG, the library could presumably collude with your NAT and make sure that the
+If your NAT supports [http://en.wikipedia.org/wiki/Internet_Gateway_Device_Protocol IDG], the library could presumably collude with your NAT and make sure that the
 outgoing port numbers and addresses in zephyrgrams are the port numbers that are visible from the
 zephyr servers.  *yawn*
 
-There should be a link to Nick's Evil Hack here.
+There <s>should be</s> ''is'' a link to [http://www.nimlabs.org/zephyrnat/ Nick's Evil Hack] here.
