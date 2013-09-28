@@ -4,7 +4,8 @@
  * Zephyr's design choices seem to imbue it with a specific [wiki:ZephyrCulture culture].
  * It is impossible to explain what Zephyr is, you must experience it for yourself.
 
-Zephyr 3.1~rc0 has [http://zephyr.1ts.org/files/zephyr-3.1%7Erc0.tar.gz escaped].  (sha512sum 416e9212423b22622055df63821b29a3e31de1da5920b76f8df3dca66527ac718ebafd0fa0dda2ecaf541173ec30bcd1c21f09ac0e44c90316ded2e2b1dd8ab8)
+Zephyr 3.1~rc1 has [http://zephyr.1ts.org/files/zephyr-3.1%7Erc1.tar.gz escaped].  (sha512sum
+96bd3a9fd522edbb5d75aab2f4ff0ab4330317390aa1b584f4629b4aa06911ae3acc8bb16e7176c859e6e03157a13889c70cdfa9f701ff8f508adf1babbbf2e8)
 
 Zephyr 3.0.2 has been [http://zephyr.1ts.org/files/zephyr-3.0.2.tar.gz released.] (sha512sum 6e821f571903e4d685a10459171a288601061f8a0c5fefdbf1f35821e8130ee0a9f841c1b3f4caf96cc12bda310461c9df808a2fd12920ffb3a066a3c91dd7df).
 Zephyr 3.0.2 makes the ss library optional, rototills the autogoo, [changeset:f276622/zephyr fixes] an icky bug in the interrealm code, and lives in [http://zephyr.1ts.org/browser/zephyr git] (`git clone git://zephyr.1ts.org/zephyr.git`).
