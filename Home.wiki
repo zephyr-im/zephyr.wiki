@@ -31,11 +31,6 @@ Authentication to this site at the moment is via the HTTP NegotiateAuth extensio
 I do want to expand this to openid and passwords in the not-to-distant future, but this was 
 the lowest-hanging fruit for the people I thought my initial audience would be.
 
-Authentication to the SVN repository is also via gssapi, but that won't matter to you unless
-you have a commit bit.
-
-This site now uses the 1ts.org [http://www.1ts.org/ca.1ts.org.crt certificate authority] ([http://www.1ts.org/ca.1ts.org.crt.asc signature]).
-
 == note about names ==
 
 Project Athena, Athena, Athena MUSE, Discuss, Hesiod, Kerberos,
