@@ -6,7 +6,8 @@
 
 Zephyr 3.1 has been [http://zephyr.1ts.org/files/zephyr-3.1.tar.gz released].  (sha512sum
 a1464e3306a9a0c3ddc966efe6d9e62b574471518a26e722daddcc44f8dee38d4bca5780008d19f8b3c7c39ff7a9690a57d78c906ce1ceb589da0a21bc8d823a)
-News for this release is pending.
+Zephyr 3.1 includes a variety of bugfixes and cleanups, API changes to support completely asynchronous clients, better/more persistent session key handling, and major local and interrealm operations enhancements.
+Thanks to Jeff Hutzelman, Chaskiel Grundman, David Benjamin, Alex Chernyakhovksy, Ray Link, Darrell Kindred, Geoffrey Thomas, and Carnegie Mellon University in general.
 
 Zephyr 3.0.2 has been [http://zephyr.1ts.org/files/zephyr-3.0.2.tar.gz released.] (sha512sum 6e821f571903e4d685a10459171a288601061f8a0c5fefdbf1f35821e8130ee0a9f841c1b3f4caf96cc12bda310461c9df808a2fd12920ffb3a066a3c91dd7df).
 Zephyr 3.0.2 makes the ss library optional, rototills the autogoo, [changeset:f276622/zephyr fixes] an icky bug in the interrealm code, and lives in [http://zephyr.1ts.org/browser/zephyr git] (`git clone git://zephyr.1ts.org/zephyr.git`).
