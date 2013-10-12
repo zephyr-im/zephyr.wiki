@@ -3,6 +3,6 @@
 
 http://www.mit.edu/afs/sipb/project/doc/izephyr/html/izephyr.html
 
-http://web.mit.edu/zephyr/doc/ looks like it has some useful stuff.  (I'm totally stealing Greg's protocol document, for instance).
+http://web.mit.edu/zephyr/doc/ looks like it has some useful stuff.  (I'm totally stealing Greg's [ZephyrProtocol protocol document], for instance).
 
 Eventually AdministeringZephyr will be useful.
