@@ -4,7 +4,7 @@
  * Zephyr's design choices seem to imbue it with a specific [wiki:ZephyrCulture culture].
  * It is impossible to explain what Zephyr is, you must experience it for yourself.
 
-Zephyr 3.1.1 has been [http://zephyr.1ts.org/files/zephyr-3.1.tar.gz released] (sha512sum
+Zephyr 3.1.1 has been [http://zephyr.1ts.org/files/zephyr-3.1.1.tar.gz released] (sha512sum
 03c811a8534b48935dc25ba6a0a342eb350de27cc0d90fec3db7735f696b1634b9a91245a20116f69af29e4eae7bd8a303e7da4846595f351d9da1e738a59283).
 Zephyr 3.1.1 includes a variety of bugfixes and cleanups, API changes to support completely asynchronous clients, better/more persistent session key handling, and major local and interrealm operations enhancements.
 Thanks to Jeff Hutzelman, Chaskiel Grundman, David Benjamin, Alex Chernyakhovksy, Ray Link, Darrell Kindred, Geoffrey Thomas, and Carnegie Mellon University in general.
