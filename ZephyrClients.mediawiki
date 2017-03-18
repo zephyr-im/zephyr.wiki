@@ -10,6 +10,7 @@ They are many.
 *zephyr.el / tzc
 *some versions of Pidgin
 *other emacs hacks
+*[Zulip](https://zulipchat.com/zephyr) ([source code](https://github.com/zulip/zulip)) -- hosted service for `ATHENA.MIT.EDU`; selfhosting possible
 
 Of course, these are all for UNIX-like platforms, which is approximately everything but Windows, which is appoximately
 everything. Unfortunately [[WindowsZephyr| Windows zephyr]] is hard for some reason.
